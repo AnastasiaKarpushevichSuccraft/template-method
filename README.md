@@ -32,8 +32,6 @@ This is the **Hollywood Principle**: *"Don't call us, we'll call you."* Subclass
 |---|---|
 | [`code/01-before.ts`](code/01-before.ts) | The problem: two exporters with a copy-pasted algorithm. One copy has lost a step (filtering), and their logs have drifted apart. |
 | [`code/02-template-method.ts`](code/02-template-method.ts) | The fix: `ReportExporter.export()` as a template method with private steps, an abstract step and a hook. Adding a Markdown exporter takes a few lines. |
-| [`code/03-our-project-base-job.ts`](code/03-our-project-base-job.ts) | A background job lifecycle: status updates, setup, `try / catch / finally` and cleanup live in the base class, and subclasses implement only `entryPoint()`. |
-| [`code/04-idea-git-webhooks.ts`](code/04-idea-git-webhooks.ts) | Git providers (GitHub, GitLab) that share the "create webhook" flow: auth, URL generation and error mapping are common, and only the request shape differs. |
 | [`code/data.ts`](code/data.ts) | Sample data |
 
 Read them in order. Each file runs on its own.
@@ -48,8 +46,6 @@ npm i --no-save typescript ts-node @types/node
 
 npx ts-node 01-before.ts
 npx ts-node 02-template-method.ts
-npx ts-node 03-our-project-base-job.ts
-npx ts-node 04-idea-git-webhooks.ts
 ```
 
 Type-check everything with `npx tsc --noEmit -p .`
