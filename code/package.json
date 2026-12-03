@@ -1,0 +1,14 @@
+{
+  "name": "template-method-examples",
+  "private": true,
+  "scripts": {
+    "01": "ts-node 01-before.ts",
+    "02": "ts-node 02-template-method.ts",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.6.0"
+  }
+}
